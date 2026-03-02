@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "durationSec": 300,
+    "attemptsAllowed": 2,
+    "allowRetry": true,
+    "passScore": 60
+  }
+]
